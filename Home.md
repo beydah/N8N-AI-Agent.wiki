@@ -80,4 +80,4 @@ While this repo defaults to **Google Gemini**, the framework is designed to work
 Yes, using Docker Desktop. However, webhooks from social media (LinkedIn) or WordPress may require a tunnel (e.g., Ngrok) or a public IP.
 
 ---
-[🔙 Back to Main README](./README.md)
+[🔙 Back to Main README](https://github.com/beydah/N8N_AI-Agent)
