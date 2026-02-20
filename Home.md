@@ -64,7 +64,7 @@ For production environments, follow these hardening steps:
 3. **Database**: Use PostgreSQL for persistent n8n data instead of the default SQLite.
 4. **Credential Isolation**: Use environment variables for sensitive API keys.
 
-Refer to [SECURITY.md](./SECURITY.md) for more details.
+Refer to [SECURITY.md](https://github.com/beydah/N8N_AI-Agent/blob/main/SECURITY.md) for more details.
 
 ---
 
